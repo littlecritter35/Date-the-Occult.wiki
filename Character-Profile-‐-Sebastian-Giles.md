@@ -1,0 +1,1 @@
+Sebastian Giles is new in town, researching the sleepy town's strange occult activity.
